@@ -2,19 +2,16 @@
 name: amazon-marketing
 description: >
   Amazon product listing optimization skill for Claude Code and AI agents.
-  Use this skill when the user mentions Amazon listings, product titles,
-  bullet points, product descriptions, backend keywords, search terms,
-  A+ Content, listing audit, Amazon SEO, ASIN optimization, SKU optimization, Rufus optimization,
-  or anything related to creating, improving, or auditing Amazon product
-  detail pages. Also trigger when the user mentions FBA/FBM product copy,
-  Amazon keyword research, competitor listing analysis, or Brand Registry content.
+  Use this skill when user mentions Amazon listings, product titles,
+  bullet points, descriptions, backend keywords, search terms,
+  A+ Content, listing audit, Amazon SEO, ASIN optimization, SKU optimization, Rufus optimization, or anything related to creating, improving, or auditing Amazon product detail pages. Also trigger when the user mentions Amazon keyword research, competitor listing analysis, or Brand Registry content.
   If the user pastes an Amazon URL, ASIN, SKU, or product data and wants copy written
   or improved, use this skill. Also trigger when the user wants to onboard
   products from `asins.csv`, create `products/[ASIN]/product-context.md`, or
   bootstrap product context from live Amazon pages. Also trigger when the user
-  wants to differentiate copy across parent/child variants or customize bullets
+  wants to differentiate copy across variants or customize bullets
   for variation children that share inherited parent content. Even if they just
-  say "optimize my listing" or "write bullets" — this is the skill.
+  say "optimize my listing" or "write bullets" — this is the skill..
 ---
 
 # Amazon Marketing Skill
